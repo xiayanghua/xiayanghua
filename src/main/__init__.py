@@ -31,16 +31,7 @@ class Grid():
 
     @current_pos.setter
     def current_pos(self, value: Tuple[int, int]) -> None:
-        """
-        current_pos 属性的 setter（作为第 1 题留空）
-
-        要求：
-          - 接受一个长度为 2 的 tuple (x, y)
-          - 若传入非 tuple 或长度不为 2，应抛出 TypeError
-          - 将 x, y 强制转换为 int ，检查是否超出了宽高范围，如果任何一个超出则将其限制在最大宽高范围即可
-          - 处理后存入 self._current_pos
-        """
-        pass  # TODO: Question 1
+        
 
     def move_forward(self) -> Tuple[int, int]:  # type: ignore
         '''
