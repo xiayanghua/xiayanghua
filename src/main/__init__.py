@@ -45,8 +45,8 @@ class Grid():
         x, y = value
         x = int(x)
         y = int(y)
-        x = max(0, min(self.width -1, x))
-        y = max(0, min(self.height -1, y))
+        x = max(0, min(self.width, x))
+        y = max(0, min(self.height, y))
         self._current_pos = (x, y)
 
     def move_forward(self) -> Tuple[int, int]:  # type: ignore
