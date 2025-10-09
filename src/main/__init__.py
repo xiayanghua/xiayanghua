@@ -45,8 +45,8 @@ class Grid():
         x, y = value
         x = int(x)
         y = int(y)
-        x = max(0, min(self.width - 1, x))
-        y = max(0, min(self.height - 1, y))
+        x = max(0, min(self.width, x))
+        y = max(0, min(self.height, y))
         self._current_pos = (x, y)
 
     def move_forward(self) -> Tuple[int, int]:  # type: ignore
@@ -100,8 +100,6 @@ class Grid():
         '''
         self.position_history[step] = self.current_pos
 
-        
-
     def get_position_at_step(self, step: int) -> tuple:  # type: ignore
         '''
         从 position_history 字典中获取指定步数的坐标
@@ -132,6 +130,8 @@ class Grid():
     返回：曼哈顿距离值
 
 """
+
+
 class AdvancedGrid(Grid):
     def __init__(self, width: int, height: int, enemy_pos: tuple):
         super().__init__(width, height, enemy_pos)
