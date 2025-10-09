@@ -45,8 +45,8 @@ class Grid():
         x, y = value
         x = int(x)
         y = int(y)
-        x = max(0, min(self.width, x))
-        y = max(0, min(self.height, y))
+        x = max(0, min(self.width -1, x))
+        y = max(0, min(self.height -1, y))
         self._current_pos = (x, y)
 
     def move_forward(self) -> Tuple[int, int]:  # type: ignore
@@ -85,7 +85,7 @@ class Grid():
 
     def find_enemy(self) -> bool:  # type: ignore
         '''
-        如果找到敌人（机器人和敌人坐标一致），就返回true
+        如果找到敌人(机器人和敌人坐标一致),就返回true
         '''
         if self.current_pos == self.enemy_pos:
             return True
@@ -95,8 +95,8 @@ class Grid():
     def record_position(self, step: int) -> None:
         '''
         将当前位置记录到 position_history 字典中
-        键(key)为步数 step，值(value)为当前坐标 self.current_pos
-        例如：step=1 时，记录 {1: (0, 0)}
+        键(key)为步数 step,值(value)为当前坐标 self.current_pos
+        例如:step=1 时，记录 {1: (0, 0)}
         '''
         self.position_history[step] = self.current_pos
 
