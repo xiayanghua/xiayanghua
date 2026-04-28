@@ -25,8 +25,8 @@ I will be joining **Trinity College Dublin (TCD)** as an exchange student for th
 </p>
 
 ### Highlighted Projects
-**[Hackathon 3rd Prize - AI Matching Platform](链接到你的黑客松仓库):** Full-stack lead. Architected the backend and engineered dynamic LLM prompts to generate personalized matching quizzes.
-**[Mini-RAG-Terminal]():** An agile MVP for local document retrieval and multi-turn QA, built with HuggingFace Embeddings and in-memory vector stores.
+**[Hackathon 3rd Prize - AI Matching Platform](https://github.com/xiayanghua/FindBud_APP):** Full-stack lead. Architected the backend and engineered dynamic LLM prompts to generate personalized matching quizzes.
+**[Mini-RAG-Terminal](https://github.com/xiayanghua/rag):** An agile MVP for local document retrieval and multi-turn QA, built with HuggingFace Embeddings and in-memory vector stores.
 
 ### Let's Connect
 **Email:** [xiayh45@qq.com]
