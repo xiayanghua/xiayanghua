@@ -30,4 +30,3 @@ I will be joining **Trinity College Dublin (TCD)** as an exchange student for th
 
 ### Let's Connect
 **Email:** [xiayh45@qq.com]
-* **WeChat:** [可选：写你的微信号，或者删掉这行]
